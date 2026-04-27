@@ -8,7 +8,7 @@ public class Main {
 
   public static void main(String[] args) {
     logger.info("CI/CD Automation Bank System Starting...");
-    BankAccount account = new BankAccount("UET-25023398", 5000.0);
+    BankAccount account = new BankAccount(5000.0);
     account.withdraw(1000.0);
     logger.info("Final balance: {}", account.getBalance());
   }
